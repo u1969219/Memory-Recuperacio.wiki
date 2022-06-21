@@ -1,0 +1,1 @@
+Benvigut a la practica individual
